@@ -1,0 +1,42 @@
+#nav{
+   height: 50px;
+   border-color: aliceblue;
+    background-color:#0f1111;
+    border-radius: 100;
+ }
+*{
+    padding:0;
+    margin:0;
+}
+#logo{
+    color: #e0b91f;
+    /* text-decoration: underline; */
+    
+/* }
+#ac{
+    color:#ffffff
+   
+}
+#mr{
+    color:#ffffff
+}
+#cc{
+    color:#ffffff
+}
+button{
+    background-color: #e0b91f; */
+}
+a{
+    margin-right:200px;
+     color:white;
+     /* text-decoration: underline; */
+}
+#nxt{
+    height:40px;
+    background-color:rgb(99, 94, 94);
+    border-radius: 100;
+}
+#nxt{
+    margin: right 150px;px;
+     color:white;
+}
